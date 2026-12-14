@@ -1,0 +1,1 @@
+Character artwork is a consistent set of simple 2D illustrations created for the portfolio. The images represent professional, technology, creative, personal and photography contexts. They are illustrative representations, not photographs.

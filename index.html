@@ -1,11 +1,12 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#F7F4ED">
-  <meta name="description" content="The creative, professional, technical and personal world of Divyansh Sharma.">
-  <title>Divyansh Sharma | A World of My Own</title>
+  <meta name="description" content="The World of Divyansh Sharma. Explore professional experience, technology projects, creative work and personal stories.">
+  <title>Know More About Divyansh Sharma | The World of Divyansh Sharma</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,83 +16,139 @@
   <script src="js/main.js" defer></script>
 </head>
 <body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"></div>
-  <header class="navbar">
-    <a class="brand" href="index.html">divyansh<span>.</span></a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span></button>
-    <nav class="nav-links" id="site-navigation" aria-label="Main navigation">
-      <a href="creative.html">Creative</a><a href="professional.html">Professional</a><a href="tech.html">Technology</a><a href="personal.html">Personal</a>
+
+  <header class="site-header" id="site-navigation">
+    <a class="brand" href="index.html" aria-label="The World of Divyansh Sharma home">divyansh<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation" data-site-nav>
+      <a class="nav-link " href="professional.html" ><span class="nav-index">01</span>Professional</a>
+      <a class="nav-link " href="tech.html" ><span class="nav-index">02</span>Technology</a>
+      <a class="nav-link " href="creative.html" ><span class="nav-index">03</span>Creative</a>
+      <a class="nav-link " href="personal.html" ><span class="nav-index">04</span>Personal</a>
     </nav>
-    <button class="contact-button" type="button" data-open-contact>Let's talk <span>↗</span></button>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+        <span class="theme-icon theme-sun" aria-hidden="true">☼</span>
+        <span class="theme-icon theme-moon" aria-hidden="true">☾</span>
+      </button>
+      <button class="contact-button" type="button" data-open-contact>Let's talk <span aria-hidden="true">↗</span></button>
+    </div>
   </header>
 
-  <main>
-    <section class="hero home-hero">
-      <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-dot"></span>A PERSONAL COLLECTION OF IDEAS AND EXPERIENCES</p>
-        <h1 class="hero-title"><span class="hero-title-line"><span>Many interests.</span></span><span class="hero-title-line hero-title-accent"><span>One evolving story.</span></span></h1>
-        <p class="hero-description">I'm Divyansh, exploring the space between business, technology and creativity. Here's a little of everything that makes me, me.</p>
-        <div class="hero-actions"><a href="#story" class="primary-button">Explore my story <span>↓</span></a><a href="personal.html" class="text-button">Get to know me <span>↗</span></a></div>
+<main id="main-content">
+
+  <section class="home-hero page-wrap">
+    <div class="home-copy" data-reveal>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> HELLO, I'M DIVYANSH SHARMA</p>
+      <h1>Different experiences.<br><em>One evolving story.</em></h1>
+      <p class="hero-lede">An IT student with hands-on experience in business operations, team leadership, AI-assisted workflows and creative production.</p>
+      <div class="hero-actions">
+        <a class="button-primary" href="professional.html">Explore my professional journey <span aria-hidden="true">↗</span></a>
+        <a class="button-text" href="personal.html">A little more about me <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="hero-scene" data-hero-scene aria-hidden="true">
-        <div class="scene-backdrop" data-depth="0.2"></div>
-        <div class="scene-orbit scene-orbit-outer" data-orbit></div><div class="scene-orbit scene-orbit-inner" data-orbit></div>
-        <div class="scene-orbit-dot dot-one"></div><div class="scene-orbit-dot dot-two"></div>
-        <div class="scene-core" data-depth="0.6"><div class="scene-core-inner"><span class="scene-monogram">DS</span><span class="scene-core-caption">A MIND IN MOTION</span></div></div>
-        <div class="scene-label scene-label-top" data-depth="1.1"><span class="scene-label-number">01</span><div><strong>Operations</strong><small>PEOPLE AND PROCESS</small></div></div>
-        <div class="scene-label scene-label-right" data-depth="1.5"><span class="scene-label-number">02</span><div><strong>Technology</strong><small>SYSTEMS AND IDEAS</small></div></div>
-        <div class="scene-label scene-label-bottom" data-depth="1.9"><span class="scene-label-number">03</span><div><strong>Creativity</strong><small>SOUND AND EXPRESSION</small></div></div>
-        <div class="scene-sparkle sparkle-one">✳</div><div class="scene-sparkle sparkle-two">✦</div>
-        <div class="scene-sticker">ALWAYS<br>EVOLVING<span>↗</span></div>
-        <span class="scene-caption">A LITTLE BIT OF EVERYTHING</span>
+      <p class="hero-aside-note">Still learning. Still building. Always curious.</p>
+    </div>
+    <div class="home-portrait-wrap" data-reveal>
+      <div class="portrait-frame">
+        <img src="assets/media/profile/divyansh-portrait.webp" alt="Divyansh Sharma in a grey suit" width="744" height="1080" fetchpriority="high">
+        <span class="portrait-index">A PERSONAL INTRODUCTION / 2026</span>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
-    </section>
+      <div class="portrait-caption"><span class="caption-mark">✳</span><span>People, process, ideas and sound.</span></div>
+    </div>
+  </section>
 
-    <section class="intro-section section-pad reveal" data-reveal>
-      <p class="eyebrow">A LITTLE INTRODUCTION</p>
-      <h2>Not just one thing.<br><span>A collection of things.</span></h2>
-      <p>From managing teams and building operational systems to making music and exploring technology, my journey has taken a few interesting turns. This website brings those different chapters together.</p>
-    </section>
+  <section class="stat-strip page-wrap" aria-label="Professional highlights" data-reveal>
+    <div class="stat-item"><strong data-count="13">13</strong><span>Team members managed</span></div>
+    <div class="stat-item"><strong data-count="10" data-suffix="+">10+</strong><span>People trained</span></div>
+    <div class="stat-item"><strong data-count="100000" data-suffix="+">100,000+</strong><span>Business records processed</span></div>
+    <div class="stat-item"><strong data-count="120">120</strong><span>Daily appointments at team peak</span></div>
+    <p class="stat-note">The appointment figure describes a wider team operation, not individual output.</p>
+  </section>
 
-    <section class="story-section section-pad" id="story">
-      <div class="story-heading reveal" data-reveal><div><p class="eyebrow">THE THREADS THAT CONNECT IT ALL</p><h2>Three sides.<br><span>One direction.</span></h2></div><p class="heading-note">Scroll through the different interests, experiences and ideas that shape my journey.</p></div>
-      <div class="story-stage" data-story-stage>
-        <article class="story-panel story-operations" data-story-panel><div class="story-panel-content"><p class="story-overline">01 / OPERATIONS AND LEADERSHIP</p><h3>I like making<br>things <em>work.</em></h3><p class="story-description">Bringing structure to moving parts. From coordinating teams and training people to building practical tracking systems, I enjoy making complex workflows easier to manage.</p><div class="story-tags"><span>Team leadership</span><span>Operations</span><span>Training</span></div></div><div class="story-art operations-art" aria-hidden="true"><div class="art-shape shape-one"></div><div class="art-shape shape-two"></div><div class="art-shape shape-three"></div><span class="art-word">BUILD.</span><span class="art-small-label">PEOPLE / PROCESS / PROGRESS</span></div><span class="story-index">01 / 03</span></article>
-        <article class="story-panel story-technology" data-story-panel><div class="story-panel-content"><p class="story-overline">02 / TECHNOLOGY AND CURIOSITY</p><h3>I like understanding<br><em>how things work.</em></h3><p class="story-description">My IT studies and hands-on experiments with spreadsheets, AI tools and digital workflows keep me curious about how everyday problems can be solved.</p><div class="story-tags"><span>Information technology</span><span>AI-assisted workflows</span><span>Systems</span></div></div><div class="story-art technology-art" aria-hidden="true"><div class="art-shape shape-one"></div><div class="art-shape shape-two"></div><div class="art-shape shape-three"></div><span class="art-word">EXPLORE.</span><span class="art-small-label">THINK / TEST / LEARN</span></div><span class="story-index">02 / 03</span></article>
-        <article class="story-panel story-creative" data-story-panel><div class="story-panel-content"><p class="story-overline">03 / MUSIC AND CREATIVE EXPRESSION</p><h3>I like making things<br><em>feel something.</em></h3><p class="story-description">Music production, DJing, content and visual ideas give me another way to explore, experiment and express myself.</p><div class="story-tags"><span>Music production</span><span>DJing</span><span>Visual creativity</span></div></div><div class="story-art creative-art" aria-hidden="true"><div class="art-shape shape-one"></div><div class="art-shape shape-two"></div><div class="art-shape shape-three"></div><span class="art-word">CREATE.</span><span class="art-small-label">SOUND / FEELING / EXPRESSION</span></div><span class="story-index">03 / 03</span></article>
-        <div class="story-meter" aria-hidden="true"><div class="story-meter-track"><div class="story-meter-fill"></div></div><span>SCROLL TO CONTINUE</span></div>
+  <section class="dimensions-section page-wrap" id="explore">
+    <div class="section-heading" data-reveal>
+      <div><p class="eyebrow">FOUR DIMENSIONS / ONE PERSON</p><h2>Choose a chapter<br><em>to explore.</em></h2></div>
+      <p class="section-intro">A quick introduction to the work, interests and experiences that make up my story.</p>
+    </div>
+    <div class="dimension-grid" data-dimension-grid>
+      <a class="dimension-card dimension-professional" href="professional.html" data-section-tile>
+        <span class="dimension-number">01 / PROFESSIONAL</span>
+        <div class="dimension-art"><img src="assets/media/characters/professional.webp" alt="Illustrated Divyansh in a suit with a laptop and notebook" loading="lazy" width="615" height="615"></div>
+        <div class="dimension-copy"><h3>Professional</h3><p>People, processes and practical impact.</p><span class="tap-cue">Tap to know more <span aria-hidden="true">↗</span></span></div>
+      </a>
+      <a class="dimension-card dimension-technology" href="tech.html" data-section-tile>
+        <span class="dimension-number">02 / TECHNOLOGY</span>
+        <div class="dimension-art"><img src="assets/media/characters/technology.webp" alt="Illustrated Divyansh working at a multi-monitor computer desk" loading="lazy" width="655" height="615"></div>
+        <div class="dimension-copy"><h3>Technology</h3><p>Systems, tools and useful solutions.</p><span class="tap-cue">Tap to know more <span aria-hidden="true">↗</span></span></div>
+      </a>
+      <a class="dimension-card dimension-creative" href="creative.html" data-section-tile>
+        <span class="dimension-number">03 / CREATIVE</span>
+        <div class="dimension-art"><img src="assets/media/characters/creative.webp" alt="Illustrated Divyansh with headphones, DJ controller and trumpet" loading="lazy" width="615" height="650"></div>
+        <div class="dimension-copy"><h3>Creative</h3><p>Music, DJing, scripts and visual ideas.</p><span class="tap-cue">Tap to know more <span aria-hidden="true">↗</span></span></div>
+      </a>
+      <a class="dimension-card dimension-personal" href="personal.html" data-section-tile>
+        <span class="dimension-number">04 / PERSONAL</span>
+        <div class="dimension-art"><img src="assets/media/characters/personal.webp" alt="Illustrated Divyansh with a backpack and camera" loading="lazy" width="655" height="650"></div>
+        <div class="dimension-copy"><h3>Personal</h3><p>People, places, memories and lessons.</p><span class="tap-cue">Tap to know more <span aria-hidden="true">↗</span></span></div>
+      </a>
+    </div>
+    <p class="tile-note">Choose a chapter to see the details. The other paths are always here when you are ready.</p>
+  </section>
+
+  <section class="home-story section-surface">
+    <div class="page-wrap home-story-grid">
+      <div data-reveal><p class="eyebrow">A SHORT VERSION OF THE STORY</p><h2>From making things work<br><em>to making things mine.</em></h2></div>
+      <div class="home-story-copy" data-reveal>
+        <p>My path has moved through content operations, appointment setting, team management and data workflows. Alongside work and an Information Technology degree, I've kept making music, learning new tools and trying out creative ideas.</p>
+        <p>I don't fit neatly into one label. This site is a place to bring those different chapters together, with the work and the process both in view.</p>
+        <a class="text-link" href="personal.html">Read the personal story <span aria-hidden="true">↗</span></a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="gallery-section section-pad" id="selected-work">
-      <div class="gallery-heading reveal" data-reveal><div><p class="eyebrow">A COLLECTION OF CREATIVE MOMENTS</p><h2>A few things<br>I've <em>made.</em></h2></div><div class="gallery-heading-right"><p>Different forms of expression. One continuous creative journey.</p><div class="gallery-controls"><button class="gallery-control" type="button" data-gallery-prev aria-label="Previous projects">←</button><button class="gallery-control" type="button" data-gallery-next aria-label="Next projects">→</button></div></div></div>
-      <div class="gallery-track" data-gallery-track tabindex="0" aria-label="Creative project gallery">
-        <article class="gallery-card"><div class="gallery-visual music-visual"><div class="music-disc"><div class="music-disc-center">DS</div></div><div class="music-label">ORIGINAL<br>MUSIC</div><span class="visual-number">01</span></div><div class="gallery-card-info"><div><span class="gallery-category">MUSIC PRODUCTION</span><h3>Sounds of my own.</h3><p>Independent compositions, collaborations and releases.</p></div><a href="creative.html#music" class="gallery-link" aria-label="Explore music projects">↗</a></div></article>
-        <article class="gallery-card"><div class="gallery-visual dj-visual"><div class="dj-console"><div class="dj-platter"><div></div></div><div class="dj-mixer"><span></span><span></span><span></span><span></span></div><div class="dj-platter"><div></div></div></div><span class="dj-title">DAVISH</span><span class="visual-number">02</span></div><div class="gallery-card-info"><div><span class="gallery-category">DJING AND PERFORMANCE</span><h3>Behind the decks.</h3><p>DJ sets, music exploration and live performance experiences.</p></div><a href="creative.html#djing" class="gallery-link" aria-label="Explore DJ performances">↗</a></div></article>
-        <article class="gallery-card"><div class="gallery-visual content-visual"><div class="content-paper"><span>IDEAS INTO STORIES</span><strong>Create.<br>Edit.<br>Share.</strong><small>CONTENT STUDIO</small></div><span class="visual-number">03</span></div><div class="gallery-card-info"><div><span class="gallery-category">CONTENT CREATION</span><h3>Ideas worth sharing.</h3><p>Scriptwriting, short-form storytelling and content production.</p></div><a href="creative.html#content" class="gallery-link" aria-label="Explore content creation">↗</a></div></article>
-        <article class="gallery-card"><div class="gallery-visual visual-creative"><img class="gallery-real-image" src="assets/media/photography/city-at-sunset.webp" alt="City skyline at sunset" loading="lazy" decoding="async"><span class="visual-number">04</span></div><div class="gallery-card-info"><div><span class="gallery-category">VISUAL EXPRESSION</span><h3>Seeing things differently.</h3><p>Photography, visual experiments and creative design.</p></div><a href="creative.html#visuals" class="gallery-link" aria-label="Explore visual work">↗</a></div></article>
+  <section class="home-end page-wrap" data-reveal>
+    <p class="eyebrow">THE STORY IS STILL IN PROGRESS</p>
+    <h2>Open to learn,<br><em>build and grow.</em></h2>
+    <button class="button-primary" type="button" data-open-contact>Say hello <span aria-hidden="true">↗</span></button>
+  </section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand-block">
+        <a class="brand" href="index.html">divyansh<span>.</span></a>
+        <p>A collection of work, experiments, experiences and everything in between.</p>
       </div>
-      <div class="gallery-footer"><span>DRAG OR SCROLL TO EXPLORE</span><span>FOUR CREATIVE CHAPTERS</span></div>
-    </section>
-
-    <section class="professional-section section-pad" id="professional-snapshot">
-      <div class="professional-heading reveal" data-reveal><div><p class="eyebrow">EXPERIENCE IN ACTION</p><h2>Making ideas<br><em>work in the real world.</em></h2></div><p class="professional-intro">A look at the teams I've managed, the systems I've built and the processes I've helped improve.</p></div>
-      <div class="professional-stats">
-        <div class="professional-stat reveal" data-reveal><span class="stat-number" data-count="13">13</span><span class="stat-label">TEAM MEMBERS MANAGED</span><p>Across appointment setting, pipeline management and conversion.</p></div>
-        <div class="professional-stat reveal" data-reveal><span class="stat-number" data-count="10" data-suffix="+">10+</span><span class="stat-label">PEOPLE TRAINED</span><p>Through a structured appointment setting training programme.</p></div>
-        <div class="professional-stat reveal" data-reveal><span class="stat-number" data-count="100000" data-suffix="+">100,000+</span><span class="stat-label">BUSINESS RECORDS PROCESSED</span><p>Across ongoing lead research, enrichment and data operations.</p></div>
+      <div class="footer-links">
+        <a href="professional.html">Professional</a>
+        <a href="tech.html">Technology</a>
+        <a href="creative.html">Creative</a>
+        <a href="personal.html">Personal</a>
       </div>
-      <div class="snapshot-link reveal" data-reveal><p>Want to see how the work came together?</p><a href="professional.html" class="primary-button">Explore professional experience <span>↗</span></a></div>
-      <p class="professional-footnote">Appointment volume reflects a wider team operation, not individual appointment-setting output.</p>
-    </section>
-
-    <section class="closing-section reveal" data-reveal><p class="eyebrow">STILL FIGURING THINGS OUT</p><h2>The best part?<br><span>There's more to come.</span></h2><p>This is an evolving collection, not a finished story.</p></section>
-    <section class="contact-section" id="contact"><div class="contact-content reveal" data-reveal><p class="eyebrow">SOMETHING ON YOUR MIND?</p><h2>Good things<br>start with a <em>hello.</em></h2><p>Have an opportunity, an idea or just want to connect? I'd be happy to hear from you.</p><button class="primary-button light-button" type="button" data-open-contact>Let's connect <span>↗</span></button></div></section>
-  </main>
-
-  <footer class="footer"><a href="index.html" class="brand">divyansh<span>.</span></a><p>Made with curiosity, coffee and a little creativity.</p><p>© <span data-year>2026</span> Divyansh Sharma</p></footer>
-
-  <dialog class="contact-dialog" data-contact-dialog aria-labelledby="contact-dialog-title"><form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close contact panel">×</button></form><p class="eyebrow">LET'S START A CONVERSATION</p><h2 id="contact-dialog-title">Good things start with a hello.</h2><p class="dialog-description">Choose the easiest way to get in touch.</p><div class="contact-methods"><div class="contact-method"><span class="method-label">EMAIL</span><strong data-contact-email>Details coming soon</strong><a data-email-link hidden>Send an email ↗</a></div><div class="contact-method"><span class="method-label">PHONE</span><strong data-contact-phone>Details coming soon</strong><a data-phone-link hidden>Call me ↗</a></div></div><p class="dialog-note">Contact details will be added before the website goes public.</p></dialog>
+      <div class="footer-contact">
+        <span class="eyebrow">SOMETHING ON YOUR MIND?</span>
+        <button class="text-link-button" type="button" data-open-contact>Let's start a conversation ↗</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Made with curiosity, coffee and a little creativity.</span>
+      <span>© <span data-year>2026</span> Divyansh Sharma</span>
+      <a href="#site-navigation">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog class="contact-dialog" data-contact-dialog aria-labelledby="contact-dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close contact panel" data-dialog-close>×</button>
+    <p class="eyebrow">LET'S START A CONVERSATION</p>
+    <h2 id="contact-dialog-title">Good things start<br><em>with a hello.</em></h2>
+    <p class="dialog-copy">Choose the easiest way to get in touch.</p>
+    <a class="contact-method" href="mailto:divyansh.shrm1305@gmail.com"><span>Email</span><strong>divyansh.shrm1305@gmail.com</strong><span>↗</span></a>
+    <a class="contact-method" href="tel:+917983850646"><span>Phone</span><strong>+91 79838 50646</strong><span>↗</span></a>
+    <p class="dialog-note">A message is always welcome.</p>
+  </dialog>
 </body>
 </html>

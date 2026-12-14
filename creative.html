@@ -1,67 +1,169 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#F7F4ED">
-  <meta name="description" content="Music, DJing, content creation and visual expression by Divyansh Sharma, also known as DAVISH.">
-  <title>Creative | Divyansh Sharma</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F7F4ED">
+  <meta name="description" content="The World of Divyansh Sharma. Explore professional experience, technology projects, creative work and personal stories.">
+  <title>Creative | The World of Divyansh Sharma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script><script src="js/main.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body data-page="creative">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"></div>
-  <header class="navbar"><a class="brand" href="index.html">divyansh<span>.</span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span></button><nav class="nav-links" id="site-navigation" aria-label="Main navigation"><a href="creative.html" aria-current="page">Creative</a><a href="professional.html">Professional</a><a href="tech.html">Technology</a><a href="personal.html">Personal</a></nav><button class="contact-button" type="button" data-open-contact>Let's talk <span>↗</span></button></header>
-  <main>
-    <section class="page-hero creative-hero"><div class="page-hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span>THE CREATIVE CHAPTER</p><p class="page-kicker">A LITTLE RHYTHM. A LOT OF CURIOSITY.</p><h1>Made of sound<br>and <em>ideas.</em></h1><p class="page-lede">Music has been one of my favourite ways to explore, experiment and express myself. From making tracks to stepping behind the decks, creativity has always found a way into my life.</p><a href="#creative-work" class="primary-button">Explore the work <span>↓</span></a></div><div class="page-hero-art creative-hero-art" aria-hidden="true"><div class="creative-orb orb-a"></div><div class="creative-orb orb-b"></div><div class="creative-orb orb-c"></div><div class="hero-art-word">DAVISH</div><span class="hero-art-note">SOUND / FEELING / EXPRESSION</span></div></section>
 
-    <section class="intro-band reveal" data-reveal><p class="eyebrow">THE NAME BEHIND THE SOUND</p><h2>Meet <em>DAVISH.</em></h2><p>My artist and DJ name. A space for original music, collaborations, live sets and creative experiments.</p></section>
+  <header class="site-header" id="site-navigation">
+    <a class="brand" href="index.html" aria-label="The World of Divyansh Sharma home">divyansh<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation" data-site-nav>
+      <a class="nav-link " href="professional.html" ><span class="nav-index">01</span>Professional</a>
+      <a class="nav-link " href="tech.html" ><span class="nav-index">02</span>Technology</a>
+      <a class="nav-link is-current" href="creative.html" aria-current="page"><span class="nav-index">03</span>Creative</a>
+      <a class="nav-link " href="personal.html" ><span class="nav-index">04</span>Personal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+        <span class="theme-icon theme-sun" aria-hidden="true">☼</span>
+        <span class="theme-icon theme-moon" aria-hidden="true">☾</span>
+      </button>
+      <button class="contact-button" type="button" data-open-contact>Let's talk <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
 
-    <section class="content-section section-pad" id="creative-work"><div class="section-heading reveal" data-reveal><div><p class="eyebrow">SELECTED CREATIVE WORK</p><h2>Different ways<br>to <em>create.</em></h2></div><p class="heading-note">A collection of music, performance and visual storytelling.</p></div>
-      <div class="creative-project-grid">
-        <article class="creative-project project-music reveal" id="music" data-reveal><div class="project-art project-art-record"><div class="record-disc"><span>DAVISH</span></div><span class="project-art-tag">ORIGINAL AUDIO</span></div><div class="project-copy"><span class="project-overline">01 / MUSIC PRODUCTION</span><h3>Built from a blank track.</h3><p>Composed, written, produced and sound engineered original songs, with independent distribution through RouteNote.</p><ul class="plain-tags"><li>Composition</li><li>Production</li><li>Recording</li><li>Mixing and mastering</li></ul><div class="audio-sample"><span class="media-overline">LISTEN TO AN ORIGINAL TRACK</span><audio controls preload="none"><source src="assets/media/audio/davish-original-track.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><a href="https://open.spotify.com/artist/4AadnKirvCqATWQ00AmgaC" target="_blank" rel="noopener noreferrer" class="media-text-link">Explore the artist profile on Spotify ↗</a></div></div></article>
-        <article class="creative-project project-dj reveal" id="djing" data-reveal><div class="project-art project-art-decks"><div class="deck-disc deck-one"></div><div class="deck-disc deck-two"></div><div class="deck-console-line"></div><span class="project-art-tag">LIVE SET / MUSSOORIE</span></div><div class="project-copy"><span class="project-overline">02 / DJING AND PERFORMANCE</span><h3>Behind the decks.</h3><p>Exploring DJing and live performance, including recording and performing a DJ set in collaboration with GoStops India at GoStops Mussoorie.</p><ul class="plain-tags"><li>DJ performance</li><li>Music selection</li><li>Live recording</li></ul><a href="https://youtu.be/2aoOZjfUtz4" target="_blank" rel="noopener noreferrer" class="media-text-link">Watch the GoStops Mussoorie DJ set ↗</a><a href="https://youtube.com/playlist?list=PLeRcfMpq1oGs3tx-6OU1A4qlHOsLRgPHg" target="_blank" rel="noopener noreferrer" class="media-text-link">Explore the laptop DJ mix playlist ↗</a></div></article>
-        <article class="creative-project project-content reveal" id="content" data-reveal><div class="project-art project-art-type"><span>IDEAS</span><strong>INTO<br>STORIES.</strong><small>SCRIPT / EDIT / SHARE</small><span class="project-art-tag">CONTENT STUDIO</span></div><div class="project-copy"><span class="project-overline">03 / CONTENT AND STORYTELLING</span><h3>Making ideas easier to feel.</h3><p>Scriptwriting in the business infotainment space, turning longer conversations and business ideas into short, engaging stories.</p><ul class="plain-tags"><li>Scriptwriting</li><li>Captions</li><li>Short-form video</li><li>Content planning</li></ul></div></article>
-        <article class="creative-project project-visual reveal" id="visuals" data-reveal><div class="project-art project-art-photo"><div class="photo-window"><div class="photo-sun"></div><div class="photo-hill hill-one"></div><div class="photo-hill hill-two"></div></div><span class="project-art-tag">VISUAL EXPLORATION</span></div><div class="project-copy"><span class="project-overline">04 / PHOTOGRAPHY AND DESIGN</span><h3>Finding a frame.</h3><p>Photography, videography, album artwork, posters, thumbnails and promotional visuals created as part of personal projects.</p><ul class="plain-tags"><li>Photography</li><li>Visual design</li><li>Canva</li><li>Video editing</li></ul></div></article>
+<main id="main-content">
+
+  <section class="page-hero page-wrap creative-hero">
+    <div class="page-hero-copy" data-reveal>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> 03 / CREATIVE</p>
+      <h1>Things I make.<br><em>Sounds I chase.</em></h1>
+      <p class="hero-lede">Music, DJing, scriptwriting and photography. Different ways to experiment, tell a story and make something feel a little more alive.</p>
+      <div class="hero-actions"><a class="button-primary" href="#music">Step into the studio <span aria-hidden="true">↓</span></a><a class="button-text" href="https://open.spotify.com/artist/4AadnKirvCqATWQ00AmgaC" target="_blank" rel="noopener noreferrer">Find DAVISH on Spotify ↗</a></div>
+    </div>
+    <div class="page-hero-illustration creative-page-art" data-reveal><img src="assets/media/characters/creative.webp" alt="Illustrated Divyansh with headphones, laptop, DJ controller and trumpet" width="615" height="650"><span class="character-phone" aria-hidden="true"><span></span></span><span class="illustration-caption">SOUND / IDEAS / EXPERIMENTS</span></div>
+  </section>
+
+  <section class="creative-intro section-surface"><div class="page-wrap creative-intro-grid"><div data-reveal><p class="eyebrow">THE NAME BEHIND THE SOUND</p><h2>Meet <em>DAVISH.</em></h2></div><div data-reveal><p>DAVISH is my artist and DJ identity. It brings together original music, collaborations, live sets and the small experiments that keep me curious about sound.</p><a class="text-link" href="https://open.spotify.com/artist/4AadnKirvCqATWQ00AmgaC" target="_blank" rel="noopener noreferrer">Explore the artist profile on Spotify ↗</a></div></div></section>
+
+  <section class="music-section page-wrap" id="music">
+    <div class="section-heading" data-reveal><div><p class="eyebrow">01 / MUSIC</p><h2>A record of<br><em>memories.</em></h2></div><p class="section-intro">One original track, one interactive vinyl and a story that started in the mountains.</p></div>
+    <div class="music-feature music-feature-immersive">
+      <div class="vinyl-panel" data-reveal>
+        <div class="turntable" data-vinyl-player aria-label="Interactive DAVISH vinyl record player">
+          <div class="turntable-platter-shadow" aria-hidden="true"></div>
+          <div class="vinyl-record" aria-hidden="true">
+            <div class="vinyl-grooves"></div>
+            <div class="vinyl-sheen"></div>
+            <div class="vinyl-label"><strong>DAVISH</strong><span>ORIGINAL TRACK</span><i>33⅓ RPM</i></div>
+            <span class="vinyl-spindle"></span>
+          </div>
+          <div class="tonearm-base" aria-hidden="true"><span></span></div>
+          <div class="tonearm" data-tonearm aria-hidden="true">
+            <span class="tonearm-pipe"></span>
+            <span class="tonearm-head"></span>
+            <span class="stylus"></span>
+          </div>
+          <span class="turntable-model" aria-hidden="true">DAVISH / DECK 01</span>
+          <span class="turntable-led" aria-hidden="true"></span>
+          <span class="vinyl-sparkle sparkle-a" aria-hidden="true">✳</span>
+          <span class="vinyl-sparkle sparkle-b" aria-hidden="true">✦</span>
+        </div>
+        <button class="needle-button" type="button" data-vinyl-toggle aria-pressed="false" aria-label="Place the stylus and play the original track">
+          <span class="needle-icon" aria-hidden="true">▶</span>
+          <span data-vinyl-label>Tap to place the stylus and play</span>
+        </button>
+        <div class="audio-shell">
+          <span class="audio-shell-label">DAVISH / ORIGINAL TRACK</span>
+          <audio class="track-audio" data-original-track controls preload="metadata" src="assets/media/audio/davish-original-track.mp3">Your browser does not support audio playback.</audio>
+        </div>
+        <p class="vinyl-hint">The record stays still until you press play. Tap again to lift the stylus and pause.</p>
       </div>
-    </section>
 
-
-
-    <section class="media-lab section-pad" id="studio-notes">
-      <div class="section-heading reveal" data-reveal>
-        <div><p class="eyebrow">INSIDE THE PROCESS</p><h2>Not just the finished<br><em>sound.</em></h2></div>
-        <p class="heading-note">A few glimpses of the process, from arranging a track to collecting visual moments.</p>
+      <div class="music-story music-story-scroll" data-music-story>
+        <p class="eyebrow">A TRACK WITH A PLACE IN IT</p>
+        <article class="music-story-step" data-music-step>
+          <span class="music-step-index">01 / THE PLACE</span>
+          <h3>Some music begins<br><em>with a place.</em></h3>
+          <p>This track was inspired by the mountains of Landour, Mussoorie. A quiet place, a passing moment, and an idea worth keeping.</p>
+        </article>
+        <article class="music-story-step" data-music-step>
+          <span class="music-step-index">02 / THE FIRST NOTES</span>
+          <h3>The chords came<br><em>together there.</em></h3>
+          <p>I created the chords while I was in Landour. The feeling of that place stayed with the music after I returned.</p>
+        </article>
+        <article class="music-story-step" data-music-step>
+          <span class="music-step-index">03 / THE MAKING</span>
+          <h3>Two months from idea<br><em>to release.</em></h3>
+          <p>Making, finalising and releasing the track took around two months. It became a small reminder of a place and a moment that stayed with me.</p>
+        </article>
+        <button class="story-toggle" type="button" data-story-toggle aria-expanded="false" aria-controls="landour-story">Tap to know more <span aria-hidden="true">+</span></button>
+        <div class="story-extra" id="landour-story" hidden>
+          <p>I carried the idea home and kept returning to it, shaping the sound until it felt ready to share. The process took around two months, from the first chords in Landour to the final release.</p>
+          <p class="story-signature">A memory from Landour, Mussoorie.</p>
+        </div>
       </div>
-      <div class="media-lab-grid">
-        <article class="media-card reveal" data-reveal>
-          <div class="media-card-heading"><span>01 / MUSIC PRODUCTION</span><span>DAVISH</span></div>
-          <video controls preload="none" playsinline poster="assets/media/posters/music-production-session.webp">
-            <source src="assets/media/video/music-production-session.mp4" type="video/mp4">
-            Your browser does not support video playback.
-          </video>
-          <div class="media-card-copy"><h3>Inside a production session.</h3><p>A screen recording from a music production session in FL Studio.</p></div>
-        </article>
-        <article class="media-card reveal" data-reveal>
-          <div class="media-card-heading"><span>02 / VISUAL STUDY</span><span>CITY LIGHTS</span></div>
-          <video controls preload="none" playsinline poster="assets/media/posters/city-night-visual.webp">
-            <source src="assets/media/video/city-night-visual.mp4" type="video/mp4">
-            Your browser does not support video playback.
-          </video>
-          <div class="media-card-copy"><h3>After the lights come on.</h3><p>A short city-at-night visual from my collected footage.</p></div>
-        </article>
-        <article class="media-card media-card-youtube reveal" data-reveal>
-          <div class="media-card-heading"><span>03 / LIVE DJ SET</span><span>GOSTOPS MUSSOORIE</span></div>
-          <div class="video-embed-wrap"><iframe src="https://www.youtube-nocookie.com/embed/2aoOZjfUtz4" title="A DJ Set in Mussoorie with GoStops" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-          <div class="media-card-copy"><h3>A set in the mountains.</h3><p>A DJ set recorded in collaboration with GoStops India at GoStops Mussoorie.</p><a href="https://youtu.be/2aoOZjfUtz4" target="_blank" rel="noopener noreferrer" class="media-text-link">Open the DJ set on YouTube ↗</a></div>
-        </article>
+    </div>
+  </section>
+
+  <section class="dj-section section-surface" id="djing"><div class="page-wrap dj-grid"><div class="dj-copy" data-reveal><p class="eyebrow">02 / DJING</p><h2>Behind<br><em>the decks.</em></h2><p>A DJ set recorded in collaboration with GoStops India at GoStops Mussoorie. A little mountain air, a controller and a room ready for music.</p><a class="text-link" href="https://youtube.com/playlist?list=PLeRcfMpq1oGs3tx-6OU1A4qlHOsLRgPHg" target="_blank" rel="noopener noreferrer">Explore the laptop DJ mix playlist ↗</a></div><a class="dj-thumbnail" href="https://youtu.be/2aoOZjfUtz4" target="_blank" rel="noopener noreferrer" aria-label="Watch the GoStops Mussoorie DJ set on YouTube" data-reveal><img src="https://img.youtube.com/vi/2aoOZjfUtz4/hqdefault.jpg" alt="Thumbnail for A DJ Set in Mussoorie with GoStops" loading="lazy" width="480" height="360"><span class="thumbnail-play" aria-hidden="true">▶</span><span class="thumbnail-caption">WATCH THE SET ON YOUTUBE ↗</span></a></div></section>
+
+  <section class="script-section page-wrap" id="scriptwriting">
+    <div class="section-heading" data-reveal><div><p class="eyebrow">03 / SCRIPTWRITING</p><h2>Divyansh's<br><em>magic.</em></h2></div><p class="section-intro">Turning longer ideas and business conversations into short, engaging stories.</p></div>
+    <div class="magic-layout">
+      <div class="magic-source" data-reveal><div class="source-placeholder"><span class="source-play">▶</span><span>ORIGINAL SOURCE VIDEO</span></div><h3>One idea, ready to become a story.</h3><p>The original YouTube video for this feature has not been supplied yet. This space will link to the source when it is available.</p><span class="status-pill">Source video needed</span></div>
+      <div class="magic-interaction" data-reveal><p class="eyebrow">A CONCEPTUAL TRANSFORMATION</p><h3>One long idea.<br><em>Three short moments.</em></h3><p>See a simple concept for how a longer idea can be shaped into short-form stories. These are illustrative formats, not published reels or performance claims.</p><button class="button-primary" type="button" data-magic-trigger aria-expanded="false" aria-controls="magic-result">Tap for Divyansh's magic <span aria-hidden="true">✦</span></button><div class="magic-result" id="magic-result" hidden><p class="magic-result-label">ILLUSTRATIVE CONCEPT / NOT PUBLISHED REELS</p><div class="reel-stack"><article class="reel-card"><span>01 / THE HOOK</span><strong>Give me one good reason to keep watching.</strong><small>SHORT-FORM ANGLE</small></article><article class="reel-card"><span>02 / THE STORY</span><strong>Make the idea simple enough to remember.</strong><small>SHORT-FORM ANGLE</small></article><article class="reel-card"><span>03 / THE PAYOFF</span><strong>Leave the viewer with one useful thought.</strong><small>SHORT-FORM ANGLE</small></article></div><p class="magic-footnote">No view counts are shown because source performance data has not been provided.</p><div class="confetti-burst" aria-hidden="true"></div></div></div>
+    </div>
+  </section>
+
+  <section class="photo-section section-surface" id="photography"><div class="page-wrap photo-feature"><div class="photo-character" data-reveal><img src="assets/media/characters/photographer.webp" alt="Illustrated Divyansh with a backpack and camera" loading="lazy" width="580" height="630"><span class="camera-flash" aria-hidden="true"></span><span class="photo-character-note">CONTENT CAPTURE</span></div><div class="photo-copy" data-reveal><p class="eyebrow">04 / PHOTOGRAPHY</p><h2>Pause.<br><em>Frame. Remember.</em></h2><p>Photography and video are ways I collect details, light and everyday moments. Here are a few views from my own camera roll.</p><button class="button-primary" type="button" data-open-gallery>See clicks <span aria-hidden="true">↗</span></button></div></div></section>
+
+  <section class="creative-experiments page-wrap"><div class="section-heading" data-reveal><div><p class="eyebrow">SOMEWHERE BETWEEN THE IDEAS</p><h2>Creative<br><em>experiments.</em></h2></div><p class="section-intro">A laptop, a phone, DJ decks, a trumpet and a room full of things to try. I like learning by making something.</p></div><div class="experiment-card" data-reveal><img src="assets/media/characters/creative.webp" alt="Illustrated Divyansh experimenting with music, a laptop and DJ equipment" loading="lazy" width="615" height="650"><div><h3>Try it. Break it. Learn from it.</h3><p>Music production, content ideas, visual experiments and small creative projects all give me a reason to keep exploring.</p><div class="tag-row"><span>FL Studio</span><span>BandLab</span><span>Canva</span><span>CapCut</span><span>VN Editor</span><span>Clipchamp</span><span>RouteNote</span></div></div></div></section>
+
+  <section class="page-end section-surface" data-reveal><div class="page-wrap page-end-inner"><p class="eyebrow">THE CREATIVE CHAPTER CONTINUES</p><h2>There is always<br><em>something new to make.</em></h2><p>Explore the work, systems and experiences behind the other chapters.</p><div class="end-links"><a class="button-primary" href="professional.html">Professional journey ↗</a><a class="button-text" href="personal.html">The personal story ↗</a></div></div></section>
+
+  <dialog class="gallery-dialog" data-gallery-dialog aria-labelledby="gallery-dialog-title"><div class="gallery-dialog-head"><div><p class="eyebrow">A FEW MOMENTS I SAVED</p><h2 id="gallery-dialog-title">See clicks.</h2></div><button class="dialog-close" type="button" aria-label="Close photo gallery" data-gallery-close>×</button></div><div class="photo-gallery-grid"><figure><img src="assets/media/photography/open-sky-over-the-city.webp" alt="Open sky above a city skyline" loading="lazy"><figcaption>Open skies over the city</figcaption></figure><figure><img src="assets/media/photography/green-city-view.webp" alt="Green space and buildings viewed from above" loading="lazy"><figcaption>A little green between buildings</figcaption></figure><figure><img src="assets/media/photography/city-at-sunset.webp" alt="Warm sunset over a city skyline" loading="lazy"><figcaption>The city at sunset</figcaption></figure></div></dialog>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand-block">
+        <a class="brand" href="index.html">divyansh<span>.</span></a>
+        <p>A collection of work, experiments, experiences and everything in between.</p>
       </div>
-    </section>
-
-    <section class="creative-tools section-pad"><div class="section-heading reveal" data-reveal><div><p class="eyebrow">MY CREATIVE TOOLKIT</p><h2>Tools for the<br><em>process.</em></h2></div><p class="heading-note">A practical mix of music, editing and design tools.</p></div><div class="tool-cloud reveal" data-reveal><span>FL Studio</span><span>BandLab</span><span>RouteNote</span><span>CapCut</span><span>VN Editor</span><span>Canva</span><span>Clipchamp</span></div></section>
-
-    <section class="page-cta reveal" data-reveal><p class="eyebrow">THE CREATIVE CHAPTER CONTINUES</p><h2>There is always<br>something <em>new to make.</em></h2><p>Explore the other sides of the story, too.</p><div class="cta-links"><a href="professional.html" class="primary-button">Professional side ↗</a><a href="tech.html" class="text-button">Explore technology ↗</a></div></section>
-  </main>
-  <footer class="footer"><a href="index.html" class="brand">divyansh<span>.</span></a><p>Made with curiosity, coffee and a little creativity.</p><p>© <span data-year>2026</span> Divyansh Sharma</p></footer>
-  <dialog class="contact-dialog" data-contact-dialog aria-labelledby="contact-dialog-title"><form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close contact panel">×</button></form><p class="eyebrow">LET'S START A CONVERSATION</p><h2 id="contact-dialog-title">Good things start with a hello.</h2><p class="dialog-description">Choose the easiest way to get in touch.</p><div class="contact-methods"><div class="contact-method"><span class="method-label">EMAIL</span><strong data-contact-email>Details coming soon</strong><a data-email-link hidden>Send an email ↗</a></div><div class="contact-method"><span class="method-label">PHONE</span><strong data-contact-phone>Details coming soon</strong><a data-phone-link hidden>Call me ↗</a></div></div><p class="dialog-note">Contact details will be added before the website goes public.</p></dialog>
-</body></html>
+      <div class="footer-links">
+        <a href="professional.html">Professional</a>
+        <a href="tech.html">Technology</a>
+        <a href="creative.html">Creative</a>
+        <a href="personal.html">Personal</a>
+      </div>
+      <div class="footer-contact">
+        <span class="eyebrow">SOMETHING ON YOUR MIND?</span>
+        <button class="text-link-button" type="button" data-open-contact>Let's start a conversation ↗</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Made with curiosity, coffee and a little creativity.</span>
+      <span>© <span data-year>2026</span> Divyansh Sharma</span>
+      <a href="#site-navigation">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog class="contact-dialog" data-contact-dialog aria-labelledby="contact-dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close contact panel" data-dialog-close>×</button>
+    <p class="eyebrow">LET'S START A CONVERSATION</p>
+    <h2 id="contact-dialog-title">Good things start<br><em>with a hello.</em></h2>
+    <p class="dialog-copy">Choose the easiest way to get in touch.</p>
+    <a class="contact-method" href="mailto:divyansh.shrm1305@gmail.com"><span>Email</span><strong>divyansh.shrm1305@gmail.com</strong><span>↗</span></a>
+    <a class="contact-method" href="tel:+917983850646"><span>Phone</span><strong>+91 79838 50646</strong><span>↗</span></a>
+    <p class="dialog-note">A message is always welcome.</p>
+  </dialog>
+</body>
+</html>

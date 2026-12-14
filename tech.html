@@ -1,39 +1,110 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#F7F4ED">
-  <meta name="description" content="Information technology studies, spreadsheet systems, AI-assisted workflows and technical exploration by Divyansh Sharma.">
-  <title>Technology | Divyansh Sharma</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F7F4ED">
+  <meta name="description" content="The World of Divyansh Sharma. Explore professional experience, technology projects, creative work and personal stories.">
+  <title>Technology | The World of Divyansh Sharma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script><script src="js/main.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
-<body data-page="tech">
+<body data-page="technology">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"></div>
-  <header class="navbar"><a class="brand" href="index.html">divyansh<span>.</span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span></button><nav class="nav-links" id="site-navigation" aria-label="Main navigation"><a href="creative.html">Creative</a><a href="professional.html">Professional</a><a href="tech.html" aria-current="page">Technology</a><a href="personal.html">Personal</a></nav><button class="contact-button" type="button" data-open-contact>Let's talk <span>↗</span></button></header>
-  <main>
-    <section class="page-hero tech-hero"><div class="page-hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span>THE TECHNOLOGY CHAPTER</p><p class="page-kicker">CURIOSITY MEETS SYSTEMS</p><h1>Understanding<br><em>how things work.</em></h1><p class="page-lede">I'm pursuing Information Technology and learning by experimenting. My practical experience so far sits at the intersection of spreadsheets, data operations, AI-assisted workflows and solving everyday process problems.</p><a href="#systems" class="primary-button">Explore my systems <span>↓</span></a></div><div class="page-hero-art tech-hero-art" aria-hidden="true"><div class="tech-grid-art"><span>01</span><span>10</span><span>11</span><span>00</span><span>AI</span><span>DS</span><span>01</span><span>10</span><span>↗</span></div><div class="tech-orbit-dot"></div></div></section>
 
-    <section class="intro-band reveal" data-reveal><p class="eyebrow">MY APPROACH TO TECHNOLOGY</p><h2>Learn by making<br><em>something useful.</em></h2><p>I am interested in technology that solves practical problems. I use tools, structured data and AI-assisted experimentation to turn repeatable work into clearer processes.</p></section>
+  <header class="site-header" id="site-navigation">
+    <a class="brand" href="index.html" aria-label="The World of Divyansh Sharma home">divyansh<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation" data-site-nav>
+      <a class="nav-link " href="professional.html" ><span class="nav-index">01</span>Professional</a>
+      <a class="nav-link is-current" href="tech.html" aria-current="page"><span class="nav-index">02</span>Technology</a>
+      <a class="nav-link " href="creative.html" ><span class="nav-index">03</span>Creative</a>
+      <a class="nav-link " href="personal.html" ><span class="nav-index">04</span>Personal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+        <span class="theme-icon theme-sun" aria-hidden="true">☼</span>
+        <span class="theme-icon theme-moon" aria-hidden="true">☾</span>
+      </button>
+      <button class="contact-button" type="button" data-open-contact>Let's talk <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
 
-    <section class="content-section section-pad" id="systems"><div class="section-heading reveal" data-reveal><div><p class="eyebrow">SYSTEMS I HAVE BUILT</p><h2>Small tools.<br><em>Useful outcomes.</em></h2></div><p class="heading-note">Practical Google Sheets and Forms systems created to support day-to-day operations.</p></div>
-      <div class="system-grid">
-        <article class="system-card system-blue reveal" data-reveal><span class="system-icon">01</span><span class="project-overline">DATA OPERATIONS</span><h3>Lead allocation calculator</h3><p>Reusable calculations to distribute lead records across team members and campaigns, with clear allocation ranges.</p><span class="system-footer">GOOGLE SHEETS</span></article>
-        <article class="system-card system-sage reveal" data-reveal><span class="system-icon">02</span><span class="project-overline">DATA QUALITY</span><h3>Duplicate detection</h3><p>Spreadsheet workflows for identifying and removing duplicate records before data is distributed for outreach.</p><span class="system-footer">FILTERS / UNIQUE</span></article>
-        <article class="system-card system-rose reveal" data-reveal><span class="system-icon">03</span><span class="project-overline">CAMPAIGN OPERATIONS</span><h3>Campaign completion tracker</h3><p>Tracking campaign progress using spreadsheet status data alongside campaign analytics.</p><span class="system-footer">GOOGLE SHEETS</span></article>
-        <article class="system-card system-sand reveal" data-reveal><span class="system-icon">04</span><span class="project-overline">CAPACITY PLANNING</span><h3>Email capacity calculator</h3><p>Reusable daily sending capacity calculations based on active accounts and their assigned limits.</p><span class="system-footer">FORMULAS / CALCULATIONS</span></article>
-        <article class="system-card system-sage reveal" data-reveal><span class="system-icon">05</span><span class="project-overline">TEAM COORDINATION</span><h3>Attendance and workload tracking</h3><p>Shared trackers for attendance, leave, employee availability and workload allocation.</p><span class="system-footer">GOOGLE SHEETS</span></article>
-        <article class="system-card system-blue reveal" data-reveal><span class="system-icon">06</span><span class="project-overline">APPOINTMENT TRACKING</span><h3>Booking status tracker</h3><p>Google Forms and Sheets workflows for recording and monitoring appointment booking information.</p><span class="system-footer">GOOGLE FORMS</span></article>
+<main id="main-content">
+
+  <section class="page-hero page-wrap tech-hero">
+    <div class="page-hero-copy" data-reveal>
+      <p class="eyebrow"><span class="eyebrow-dot"></span> 02 / TECHNOLOGY</p>
+      <h1>Curiosity meets<br><em>useful systems.</em></h1>
+      <p class="hero-lede">I'm studying Information Technology and learning by experimenting. My practical work so far sits where spreadsheets, data operations, AI-assisted workflows and everyday problem-solving meet.</p>
+      <div class="hero-actions"><a class="button-primary" href="#systems">Explore the systems <span aria-hidden="true">↓</span></a><a class="button-text" href="professional.html">See where they are used ↗</a></div>
+    </div>
+    <div class="page-hero-illustration tech-page-art" data-reveal><img src="assets/media/characters/technology.webp" alt="Illustrated Divyansh at a multi-monitor workstation with code and an AI chat window" width="655" height="615"><span class="illustration-caption">THINK / TEST / LEARN</span></div>
+  </section>
+
+  <section class="tech-intro section-surface"><div class="page-wrap tech-intro-grid"><div data-reveal><p class="eyebrow">MY APPROACH TO TECHNOLOGY</p><h2>Learn by making<br><em>something useful.</em></h2></div><p data-reveal>I am interested in technology that solves practical problems. I start with a repeatable task, look for a clearer way to handle it, then use available tools to make the process easier to understand and manage.</p></div></section>
+
+  <section class="systems-section page-wrap" id="systems">
+    <div class="section-heading" data-reveal><div><p class="eyebrow">PRACTICAL SYSTEMS</p><h2>Small tools.<br><em>Useful outcomes.</em></h2></div><p class="section-intro">These are working spreadsheet and form systems created to support everyday operations.</p></div>
+    <div class="systems-grid">
+      <article class="system-card" data-reveal><span class="system-number">01</span><div class="system-icon">↗</div><h3>Lead allocation calculator</h3><div class="system-flow"><span>Lead list</span><b>→</b><span>Distribution</span><b>→</b><span>Row ranges</span></div><div class="system-detail"><h4>Problem</h4><p>Large lists need to be divided fairly across people and campaigns.</p><h4>Approach</h4><p>A reusable sheet calculates allocations and row ranges from the total count and team size.</p><h4>Practical value</h4><p>Less repetitive calculation and clearer handoffs.</p></div></article>
+      <article class="system-card" data-reveal><span class="system-number">02</span><div class="system-icon">⌕</div><h3>Duplicate detection</h3><div class="system-flow"><span>Records</span><b>→</b><span>Check</span><b>→</b><span>Clean list</span></div><div class="system-detail"><h4>Problem</h4><p>Duplicate records make outreach lists harder to manage.</p><h4>Approach</h4><p>Spreadsheet checks and duplicate-removal workflows identify repeated entries before distribution.</p><h4>Practical value</h4><p>Cleaner lists and fewer repeated records in the workflow.</p></div></article>
+      <article class="system-card" data-reveal><span class="system-number">03</span><div class="system-icon">▤</div><h3>Campaign completion tracker</h3><div class="system-flow"><span>Campaign data</span><b>→</b><span>Progress</span><b>→</b><span>Next action</span></div><div class="system-detail"><h4>Problem</h4><p>Campaigns need a clear view of progress and remaining work.</p><h4>Approach</h4><p>Spreadsheet status data is reviewed alongside campaign analytics.</p><h4>Practical value</h4><p>A clearer view of which campaigns need attention.</p></div></article>
+      <article class="system-card" data-reveal><span class="system-number">04</span><div class="system-icon">◷</div><h3>Daily email capacity calculator</h3><div class="system-flow"><span>Active accounts</span><b>→</b><span>Limits</span><b>→</b><span>Daily total</span></div><div class="system-detail"><h4>Problem</h4><p>Daily sending capacity changes with account count and per-account limits.</p><h4>Approach</h4><p>A reusable calculator combines active accounts and their assigned limits.</p><h4>Practical value</h4><p>Quick capacity estimates for daily planning.</p></div></article>
+      <article class="system-card" data-reveal><span class="system-number">05</span><div class="system-icon">▦</div><h3>Attendance and workload tracking</h3><div class="system-flow"><span>Availability</span><b>→</b><span>Workload</span><b>→</b><span>Overview</span></div><div class="system-detail"><h4>Problem</h4><p>Attendance, leave, availability and assignments need to stay visible.</p><h4>Approach</h4><p>Shared trackers organise employee status and workload allocation.</p><h4>Practical value</h4><p>A more organised view of team availability and assigned work.</p></div></article>
+      <article class="system-card" data-reveal><span class="system-number">06</span><div class="system-icon">✓</div><h3>Appointment status tracker</h3><div class="system-flow"><span>Form entry</span><b>→</b><span>Sheet</span><b>→</b><span>Status</span></div><div class="system-detail"><h4>Problem</h4><p>Booked appointments need a consistent way to be recorded and monitored.</p><h4>Approach</h4><p>Google Forms and Sheets capture booking information and status.</p><h4>Practical value</h4><p>More consistent appointment tracking.</p></div></article>
+    </div>
+    <p class="small-note">Examples are described at a high level. No private company records or prospect data are included.</p>
+  </section>
+
+  <section class="ai-section section-surface"><div class="page-wrap ai-grid"><div data-reveal><p class="eyebrow">AI AND EXPERIMENTATION</p><h2>Learning with<br><em>a little help.</em></h2><p>I've created Custom GPT experiences for appointment setter training and prospect objection support. I also use AI-assisted development to explore website creation, understand code and debug experiments while continuing to learn the foundations. I am not presenting this as independent software engineering experience. AI tools helped generate and explain code that I then reviewed, tested and refined.</p><p>I'm open to learning new tools and technologies, especially when they help turn a practical problem into something useful.</p></div><div class="assistant-card" data-reveal><div class="assistant-top"><span class="assistant-dot"></span><span>AN UNOFFICIAL BUILD COMPANION</span></div><img src="assets/media/characters/technology.webp" alt="Illustrated character at a computer" loading="lazy" width="655" height="615"><button class="assistant-question" type="button" data-assistant-toggle aria-expanded="false" aria-controls="assistant-answer">Who helped bring this site to life? <span aria-hidden="true">+</span></button><div class="assistant-answer" id="assistant-answer" hidden><p>Divyansh brought the ideas, research and creative direction. AI assistance helped generate, explain, debug and refine parts of the code.</p><p class="assistant-credit">Special credit to <strong>Mr. Chad Gee Bitte</strong>, the unofficial late-night build companion.</p></div></div></div></section>
+
+  <section class="learning-section page-wrap"><div class="section-heading" data-reveal><div><p class="eyebrow">ACADEMIC FOUNDATION</p><h2>Learning the<br><em>fundamentals.</em></h2></div><p class="section-intro">Formal study alongside practical experimentation.</p></div><div class="education-card" data-reveal><span class="company-label">B.TECH / INFORMATION TECHNOLOGY</span><h3>IIMT, affiliated with Dr. A.P.J. Abdul Kalam Technical University</h3><p>Currently pursuing a B.Tech in Information Technology. Expected graduation: 2028.</p></div><div class="dbms-note" data-reveal><span class="eyebrow">EARLIER ACADEMIC PROJECT</span><h3>Library Database Management System</h3><p>A group project using Python and MySQL. My contribution focused on documentation and presentation, with development completed collaboratively by the team.</p></div></section>
+
+  <section class="page-end section-surface" data-reveal><div class="page-wrap page-end-inner"><p class="eyebrow">ALWAYS LEARNING</p><h2>Curiosity is a<br><em>good starting point.</em></h2><p>I'm still exploring, testing ideas and building practical skills one project at a time.</p><div class="end-links"><a class="button-primary" href="creative.html">Explore creative work ↗</a><a class="button-text" href="personal.html">A little more about me ↗</a></div></div></section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand-block">
+        <a class="brand" href="index.html">divyansh<span>.</span></a>
+        <p>A collection of work, experiments, experiences and everything in between.</p>
       </div>
-    </section>
-
-    <section class="ai-section section-pad"><div class="ai-feature reveal" data-reveal><div class="ai-feature-copy"><p class="eyebrow">AI AND EXPERIMENTATION</p><h2>Using AI to<br><em>learn and build.</em></h2><p>I've created Custom GPT experiences for appointment setting, prospect objection support and trainee guidance. I also use AI-assisted development to explore website creation, understand code and debug experiments while continuing to learn the fundamentals.</p><div class="experience-tags"><span>Custom GPTs</span><span>Prompt design</span><span>AI-assisted prototyping</span><span>Learning by building</span></div></div><div class="ai-visual" aria-hidden="true"><div class="ai-window"><div class="ai-window-top"><i></i><i></i><i></i><span>WORKSPACE</span></div><div class="ai-message ai-message-user">How can I make this process simpler?</div><div class="ai-message ai-message-assistant"><b>Let's break it down.</b><span class="ai-line"></span><span class="ai-line short"></span><span class="ai-line"></span></div><div class="ai-input">Ask a question <span>↗</span></div></div></div></div></section>
-
-    <section class="education-tech section-pad"><div class="section-heading reveal" data-reveal><div><p class="eyebrow">ACADEMIC FOUNDATION</p><h2>Learning the<br><em>foundations.</em></h2></div><p class="heading-note">Formal study alongside practical experimentation.</p></div><div class="education-card reveal" data-reveal><div><span class="project-overline">CURRENT STUDIES</span><h3>B.Tech in Information Technology</h3><p>IIMT, affiliated with Dr. A.P.J. Abdul Kalam Technical University.</p></div><div class="education-year"><strong>2028</strong><span>EXPECTED GRADUATION</span></div></div><div class="academic-project reveal" data-reveal><span class="project-overline">ACADEMIC GROUP PROJECT</span><h3>Library Database Management System</h3><p>A group project using Python and MySQL. My contribution focused on documentation and presentation, with the project developed collaboratively by the team.</p><div class="experience-tags"><span>Python</span><span>MySQL</span><span>Database concepts</span><span>Documentation</span></div></div></section>
-
-    <section class="page-cta reveal" data-reveal><p class="eyebrow">ALWAYS LEARNING</p><h2>Curiosity is a<br><em>good starting point.</em></h2><p>Explore the professional work where some of these systems are used.</p><div class="cta-links"><a href="professional.html" class="primary-button">Professional experience ↗</a><a href="personal.html" class="text-button">My personal story ↗</a></div></section>
-  </main>
-  <footer class="footer"><a href="index.html" class="brand">divyansh<span>.</span></a><p>Made with curiosity, coffee and a little creativity.</p><p>© <span data-year>2026</span> Divyansh Sharma</p></footer>
-  <dialog class="contact-dialog" data-contact-dialog aria-labelledby="contact-dialog-title"><form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close contact panel">×</button></form><p class="eyebrow">LET'S START A CONVERSATION</p><h2 id="contact-dialog-title">Good things start with a hello.</h2><p class="dialog-description">Choose the easiest way to get in touch.</p><div class="contact-methods"><div class="contact-method"><span class="method-label">EMAIL</span><strong data-contact-email>Details coming soon</strong><a data-email-link hidden>Send an email ↗</a></div><div class="contact-method"><span class="method-label">PHONE</span><strong data-contact-phone>Details coming soon</strong><a data-phone-link hidden>Call me ↗</a></div></div><p class="dialog-note">Contact details will be added before the website goes public.</p></dialog>
-</body></html>
+      <div class="footer-links">
+        <a href="professional.html">Professional</a>
+        <a href="tech.html">Technology</a>
+        <a href="creative.html">Creative</a>
+        <a href="personal.html">Personal</a>
+      </div>
+      <div class="footer-contact">
+        <span class="eyebrow">SOMETHING ON YOUR MIND?</span>
+        <button class="text-link-button" type="button" data-open-contact>Let's start a conversation ↗</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Made with curiosity, coffee and a little creativity.</span>
+      <span>© <span data-year>2026</span> Divyansh Sharma</span>
+      <a href="#site-navigation">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog class="contact-dialog" data-contact-dialog aria-labelledby="contact-dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close contact panel" data-dialog-close>×</button>
+    <p class="eyebrow">LET'S START A CONVERSATION</p>
+    <h2 id="contact-dialog-title">Good things start<br><em>with a hello.</em></h2>
+    <p class="dialog-copy">Choose the easiest way to get in touch.</p>
+    <a class="contact-method" href="mailto:divyansh.shrm1305@gmail.com"><span>Email</span><strong>divyansh.shrm1305@gmail.com</strong><span>↗</span></a>
+    <a class="contact-method" href="tel:+917983850646"><span>Phone</span><strong>+91 79838 50646</strong><span>↗</span></a>
+    <p class="dialog-note">A message is always welcome.</p>
+  </dialog>
+</body>
+</html>

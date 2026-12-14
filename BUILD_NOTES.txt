@@ -1,0 +1,30 @@
+THE WORLD OF DIVYANSH SHARMA | LIQUID GLASS V4
+
+This release keeps the existing five-page information architecture and upgrades the shared visual system across all pages.
+
+Visual system:
+- Editorial typography and warm, multi-colour brand palette retained.
+- Liquid-glass surfaces applied to navigation, cards, panels, dialogs and controls.
+- Light and dark themes remain manually switchable and persisted in local storage.
+- Ambient lighting and restrained glass reflections added.
+
+Motion system:
+- Kinetic word reveals, scroll reveals and staggered card entrances.
+- Pointer-responsive glass highlights and desktop card tilt.
+- Parallax on portraits and illustrated characters.
+- Animated metric counters and glass page transitions.
+- Reduced-motion preference disables non-essential motion.
+
+Creative vinyl:
+- Physical-looking grooved vinyl, metal tonearm and stylus.
+- The record remains still until the visitor presses the play button.
+- Audio playback begins only after user interaction.
+- Pause lifts the tonearm and stops the record.
+- Landour story is revealed as three scroll-led chapters.
+
+Deployment:
+- Static website. Keep index.html at the repository root.
+- Commit and push the contents of this folder to the existing GitHub Pages repository.
+- GSAP and Google Fonts are loaded from CDNs. Native content and controls remain available if the CDN is unavailable.
+
+No private source folder is included in this package.
